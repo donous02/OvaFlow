@@ -1,0 +1,6 @@
+-r base.txt
+black>=24.4,<25.0
+ruff>=0.4,<0.5
+pytest>=8.2,<9.0
+pytest-django>=4.8,<5.0
+
